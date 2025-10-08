@@ -1,0 +1,87 @@
+.cart{
+    width:300px;
+    background:white; 
+    border-radius:15px;
+    box-shadow:0 10PX 20PX rgba(0,0,0,0,1);
+    overflow: hidden;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin: "30px";
+    background-color: rgb(253, 253, 245);
+}
+.card-header img{
+    width:100%;
+    height:150px;
+    object-fit: contain;
+    background-color: beige;
+}
+body{
+    padding:20px;
+    display: flex;
+    justify-content: center;
+    background-color: beige;
+}
+h2{
+    margin-bottom:10PX;
+}
+P{
+    font-size:14PX ;
+    color: gray;
+}
+button{
+    background-color: royalblue;
+    color: beige ;
+    padding:15px;
+    border-radius:10px;
+    margin:20PX;
+}
+.pay-btn{
+    background-color: rgb(11, 76, 216);
+    color: azure;
+    border:none;
+    padding:10px 30px;
+    border-radius:10px;
+    cursor:pointer;
+}
+.cancel{
+    display: block;
+    margin-top:0;
+    color: rgb(95, 90, 90);
+    text-decoration:none;
+    font-size:14px;
+}
+.change {
+  font-size: 15px;
+  color: hsl(245, 75%, 52%);
+  text-decoration: underline;
+  cursor: pointer;
+margin:10PX ;
+}
+.music{
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  display: flex;
+ justify-content: space-between;}
+.musi {
+    width:40px;
+    height:40px;
+    border-radius:200px;
+}
+.button{
+    width: 300px;
+    height: 50px;
+    background-color: rgb(228, 233, 233);
+    border-radius:10PX ;
+   
+}
+.title {
+  font-weight: bold;
+  font-size: 15px;
+  display: block;
+}
+.price {
+  color: #010308;
+  font-size: 14px;
+}
+

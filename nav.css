@@ -1,0 +1,89 @@
+
+body{
+    display: flex;
+    font-family:Arial, Helvetica, sans-serif ;
+    background-color: rgb(252, 215, 235);
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    
+}
+img{
+    width: 150PX;
+    height: 150PX;
+    border-radius: 300PX;
+    border-style: solid;
+    border-color: rgb(235, 121, 193);
+    position: relative;
+    top: 9PX;
+    
+   
+
+}
+.image{
+    background-color: rgb(235, 121, 193);
+    width: 100%;
+    text-align: center;
+    padding-bottom: 10PX;
+    height: 130PX;
+  
+}
+section{
+    width: 300PX;
+    height: 400PX;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow:0 6PX 6PX 6px palevioletred;
+    text-shadow: 0 1PX 6PX rgb(179, 35, 83);
+    
+    
+}
+h2{
+    margin-bottom: 2%;
+}
+P{
+    margin-top: 0%;
+}
+.fb{
+   color: white;
+    background-color:rgb(87, 45, 165)
+    ;
+    width: 28PX;
+    height:25PX; 
+    border-radius: 50%
+}
+.twitter{
+     background-color: rgb(103, 103, 238);
+     border-radius:50% ;
+      width: 28PX;
+    height:25PX;
+
+}
+.insta{
+    border-radius:50% ;
+      width: 28PX;
+    height:25PX;
+    background-color: rgb(160, 89, 226);
+}
+.youtube{
+    border-radius:50% ;
+      width: 28PX;
+    height:25PX;
+    background-color: rgb(223, 30, 30);
+}
+button{
+    background-color: rgb(235, 121, 193);
+    height: 30PX;
+    width:90PX ;
+    border-radius:40px ; 
+    margin-top:10PX ;
+    
+
+}
+.icon2{
+    display: flex;
+    gap: 20px;
+    margin-top: 10PX;
+}
